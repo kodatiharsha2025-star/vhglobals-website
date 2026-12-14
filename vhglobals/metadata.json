@@ -1,0 +1,7 @@
+{
+  "name": "VHGLOBALS",
+  "description": "Turn content into cash with high-retention video. Scale your enterprise effortlessly using elite short-form and long-form video editing retainers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
